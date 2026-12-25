@@ -18,10 +18,6 @@
   const current=(location.pathname.split('/').pop()||'HomeC.html').toLowerCase();
   const index=pages.findIndex(p=>p.file.toLowerCase()===current);
   if(index<0)return;
-  const top=document.createElement('div');
-  top.className='book-topline';
-  top.innerHTML='<span>CONSTANTINE</span><span aria-hidden="true">✦</span><a href="contents.html">THE DIGITAL BOOK</a>';
-  document.body.insertBefore(top,document.body.firstChild);
   const nav=document.createElement('nav');
   nav.className='book-navigation';
   nav.setAttribute('aria-label','Book page navigation');
