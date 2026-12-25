@@ -4,15 +4,7 @@
 
   const pages = [
     ['Home', 'HomeC.html'],
-    ['Jesus Christ', 'Jesus.html'],
-    ['Trinity & Angels', 'htaa.html'],
-    ['Miracles', 'Miracles.html'],
-    ['Saints', 'catholicsaints.html'],
-    ['Kings', 'Kings.html'],
-    ['Prophets', 'vog.html'],
-    ['People', 'resp.html'],
-    ['Bible Quotes', 'Quotes.html'],
-    ['Prayer Wall', 'PrayerWall.html'],
+    ['Table of Contents', 'contents.html'],
     ['Settings', 'settings.html']
   ];
 
